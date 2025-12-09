@@ -1,0 +1,114 @@
+.fourth-side{
+       width: 100%;
+    height: 2924px;
+    background: #ffff;
+}
+
+.inside-fourth-side{
+    width: 100%;
+    height: 810px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.service-in-fourth{
+       width: 466px ;
+    height: 460px ;
+
+    font-size: 25px;
+}
+
+.services{
+    width: 150px;
+    height: 48px ;
+    border: 1px solid #2673F0;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.explore-services{
+  
+  width: 1160px;
+  height: 110px;
+  margin: 70px 20px 0 05%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-services{
+    width: 90%;
+    height:368px ;
+    margin: 20px 05% 0 05%; 
+    justify-content: space-between;
+    display: flex;
+}
+
+.card-i{
+    width: 270px;
+    height: 368px;
+    background: #EEEE;
+}
+
+.images-in-cardi{
+    margin: 30px 0 0 30px;
+}
+
+
+.after-images-in-cardi{
+    margin: 50px 30px 15px 30px;
+    width: 190px;
+    line-height: 30px;
+}
+
+.after-cardi{
+    width: 170px;
+    height: 48px;
+    border: 1px solid #2673F0;
+    margin-top: 80px;
+    margin-left: 43%;
+    margin-right: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2673F0;
+}
+
+.portfolio{
+    width: 440px;
+    height: 200px;
+    margin: 20% 45% 0 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 25px;
+}
+
+.images-after-portfolio{
+    width: 1277px;
+    height: 780px;
+display: flex;
+justify-content: space-evenly;
+margin-top: 80px;
+flex-wrap: wrap;
+}
+
+
+.bitmap-21{
+    width: 470px;
+    height: 416px;
+
+}
+
+
+
+.after-bitmap-21{
+    width: 470px;
+    margin-left: 15px;
+    
+}

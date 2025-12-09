@@ -1,0 +1,972 @@
+@media (max-width:1200px) {
+    
+  body{
+        width: 100%;  
+         font-family: 'Space Grotesk';
+
+    }
+
+.nav{
+    width:100%;
+    height: 880px;
+    background: linear-gradient(#E2E5F3, #FCE9E1);
+    
+}
+
+.navigator{
+ width: 100%;
+ height: 48px;
+ display: flex;
+ align-items: center;
+ justify-content: space-around;
+
+}
+
+
+
+.about{
+    display: flex;
+    width: 30%;
+    height: 48px;
+    justify-content: space-between;
+ 
+}
+
+.contact{
+   width: 12%;
+   height: 48px;
+   border: 1px solid #2673F0;
+   color: #2673F0;
+   padding-left: 40px;
+
+}
+
+.inside-nav{
+   
+    width: 95%;
+    height: 810px;
+    margin: 20px 20px 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.future{
+    width: 35% ;
+    height: 420px ;
+font-size: 25px;
+    
+}
+
+.discover{
+   width: 24%;
+   height: 48px;
+   background: #2673F0;
+   color: #ffff;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   border-radius: 05px;
+   font-size: 15px;
+}
+
+.pic6{
+    width: 90%;
+}
+.round{
+    background: url(Images/rounds.png);
+    width: 60%;
+    height: 783px;
+  
+}
+
+
+.producing-goods{
+    width: 100%;
+    height: 1760px;
+    background:#ffff,
+
+}
+
+.inside-producing-goods{
+    width: 100%;
+    height: 810px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.about2{
+        width: 426px ;
+    height: 460px ;
+    font-size: 25px;
+}
+
+a{
+    text-decoration: none;
+    color: #2673F0;
+}
+.about-us{
+    width: 150px;
+    height: 48px ;
+    border: 1px solid #2673F0;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.pic7{
+    width: 80%;
+}
+
+.numbers{
+    
+
+    width: 100%;
+    height: 80px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.easy-steps{
+
+    width: 100%;
+    height: 110px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.opposite-easy{
+    width: 300px;
+}
+
+.how-we-work{
+
+    width: 100%;
+    height: 402px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bitmap18{
+    width: 287px;
+    height: 320px;
+    background: url(Images/Bitmap\(18\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.after-bitmap18{
+    width: 310px;
+    height: 80px;
+    margin-top: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 25px;
+
+}
+
+.soluta{
+    width: 180px;
+    height: 95px;
+}
+
+.bitmap20{
+    width: 310px;
+    height: 320px;
+background: url(Images/Bitmap\(20\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+.bitmap19{
+    width: 310px;
+    height: 320px;
+    background: url(Images/Bitmap\(19\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+
+
+
+}
+
+
+
+@media (max-width:900px) {  
+    body{
+        width: 100%;  
+         font-family: 'Space Grotesk';
+
+    }
+
+
+    
+.nav{
+    width:100%;
+    height: 880px;
+    background: linear-gradient(#E2E5F3, #FCE9E1);
+    
+}
+
+.navigator{
+ width: 100%;
+ height: 48px;
+ display: flex;
+ align-items: center;
+ justify-content: space-around;
+
+}
+
+
+
+.about{
+    display: flex;
+    width: 40%;
+    height: 48px;
+    justify-content: space-between;
+    
+}
+
+.contact{
+   width: 12%;
+   height: 48px;
+   border: 1px solid #2673F0;
+   color: #2673F0;
+   padding-left: 12px;
+
+}
+
+.inside-nav{
+
+    width: 95%;
+    height: 810px;
+    margin: 20px 20px 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.future{
+    width: 35% ;
+    height: 450px ;
+font-size: 25px;
+    
+}
+
+.discover{
+   width: 32%;
+   height: 48px;
+   background: #2673F0;
+   color: #ffff;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   border-radius: 05px;
+   font-size: 15px;
+}
+
+.pic6{
+    width: 70%;
+    height: 80%;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+
+.round{
+    background: url(Images/rounds.png);
+    width: 60%;
+    height: 783px;
+ 
+}
+
+.producing-goods{
+    width: 100%;
+    height: 1760px;
+    background:#ffff,
+
+}
+
+.inside-producing-goods{
+
+    width: 100%;
+    height: 810px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.about2{
+        width: 426px ;
+    height: 460px ;
+
+    font-size: 25px;
+}
+
+a{
+    text-decoration: none;
+    color: #2673F0;
+}
+.about-us{
+    width: 150px;
+    height: 48px ;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.numbers{
+    
+
+    width: 90%;
+    height: 80px;
+    margin: 70px 10% 10% ;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.easy-steps{
+
+    width: 100%;
+    height: 110px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.opposite-easy{
+    width: 400px;
+}
+
+.how-we-work{
+  
+    width: 100%;
+    height: 402px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bitmap18{
+    width: 270px;
+    height: 320px;
+
+    background: url(Images/Bitmap\(18\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.after-bitmap18{
+    width: 270px;
+    height: 80px;
+   
+    margin-top: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 25px;
+}
+
+.soluta{
+    width: 200px;
+}
+
+.bitmap20{
+    width: 270px;
+    height: 320px;
+ 
+background: url(Images/Bitmap\(20\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+.bitmap19{
+    width: 270px;
+    height: 320px;
+  
+    background: url(Images/Bitmap\(19\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+
+body{
+    width: 100%;
+}
+
+
+
+
+}
+
+
+@media (max-width:800px) {
+      body{
+        width: 100%;  
+         font-family: 'Space Grotesk';
+
+    }
+.nav{
+    width:100%;
+    height: 1390px;
+    background: linear-gradient(#E2E5F3, #FCE9E1);
+    
+}
+
+.navigator{
+ width: 100%;
+ height: 48px;
+
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+
+}
+
+
+
+.about{
+    display: flex;
+    width: 50%;
+    height: 48px;
+    justify-content: space-between;
+  
+}
+
+.contact{
+   width: 15%;
+   height: 48px;
+   border: 1px solid #2673F0;
+   color: #2673F0;
+   display: flex;
+   align-items: center;
+   font-size: 11px;
+   
+
+}
+
+.inside-nav{
+   
+    width: 100%;
+    height: 1250px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+   margin-top: 30px;
+  
+}
+
+
+.future{
+    width: 65% ;
+    height: 440px ;
+font-size: 25px;
+    
+}
+
+.discover{
+   width: 45%;
+   height: 48px;
+   background: #2673F0;
+   color: #ffff;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   border-radius: 05px;
+   font-size: 15px;
+}
+
+.pic6{
+    width: 70%;
+    height: 80%;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+.round{
+    background: url(Images/rounds.png);
+   width: 90%;
+    height: 703px;
+    margin-right: 200px;
+  
+}
+
+
+.producing-goods{
+    width: 100%;
+    height: 1760px;
+    background:#ffff,
+
+}
+
+.inside-producing-goods{
+
+    width: 100%;
+    height: 810px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.pic{
+    width: 70%;
+}
+
+.about2{
+        width: 426px ;
+    height: 660px ;
+
+    font-size: 25px;
+}
+
+a{
+    text-decoration: none;
+    color: #2673F0;
+}
+.about-us{
+    width: 160px;
+    height: 48px ;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+.numbers{
+    
+
+    width: 100%;
+    height: 80px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.technology{
+       width: 320px ;
+    height: 420px ;
+font-size: 22px;
+}
+
+.easy-steps{
+
+    width: 96%;
+    height: 110px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+}
+
+.opposite-easy{
+    width: 350px;
+}
+
+.how-we-work{
+
+    width: 100%;
+    height: 402px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bitmap18{
+    width: 200px;
+    height: 320px;
+
+    background: url(Images/Bitmap\(18\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.after-bitmap18{
+    width: 200px;
+    height: 80px;
+
+    margin-top: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 25px;
+    
+}
+
+.soluta{
+    width: 150px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.bitmap20{
+    width: 200px;
+    height: 320px;
+  
+background: url(Images/Bitmap\(20\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+.bitmap19{
+    width: 200px;
+    height: 320px;
+ 
+    background: url(Images/Bitmap\(19\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+
+
+}
+
+
+
+
+@media (max-width:600px) {
+    body{
+        width: 100%;  
+         font-family: 'Space Grotesk';
+
+    }
+.nav{
+    width:100%;
+    height: 1390px;
+    background: linear-gradient(#E2E5F3, #FCE9E1);
+    
+}
+
+.navigator{
+ width: 100%;
+ height: 48px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+
+}
+
+
+
+.about{
+    display: flex;
+    width: 50%;
+    height: 48px;
+    justify-content: space-between;
+   
+   
+}
+
+.contact{
+   width: 15%;
+   height: 48px;
+   border: 1px solid #2673F0;
+   color: #2673F0;
+   display: flex;
+   align-items: center;
+   font-size: 11px;
+   
+
+}
+
+.inside-nav{
+
+    width: 100%;
+    height: 1250px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+   margin-top: 30px;
+  
+}
+
+.technology{
+       width: 320px ;
+    height: 420px ;
+font-size: 20px;
+}
+
+.about2{
+        width: 350px ;
+    height: 692px ;
+    font-size: 22px;
+}
+.future{
+    width: 54% ;
+    height: 440px ;
+font-size: 25px;
+    
+}
+
+.discover{
+   width: 45%;
+   height: 48px;
+   background: #2673F0;
+   color: #ffff;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   border-radius: 05px;
+   font-size: 15px;
+}
+
+.pic6{
+    width: 70%;
+    height: 80%;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+.round{
+    background: url(Images/rounds.png);
+   width: 90%;
+    margin-right: 200px;
+  
+}
+
+
+}
+
+
+@media (max-width:445px) {
+    body{
+        width: 100%;
+           font-family: 'Space Grotesk';
+    }
+.nav{
+    width:100%;
+    height: 1290px;
+    background: linear-gradient(#E2E5F3, #FCE9E1);
+    
+}
+
+.navigator{
+ width: 100%;
+ height: 48px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+
+}
+
+
+
+.about{
+    display: flex;
+    width: 55%;
+    height: 48px;
+    justify-content: space-between;
+   font-size: small;
+}
+
+.contact{
+   width: 15%;
+   height: 48px;
+   border: 1px solid #2673F0;
+   color: #2673F0;
+   display: flex;
+   align-items: center;
+  font-size: x-small;
+   padding-right: 15px;
+
+}
+
+.inside-nav{
+
+    width: 100%;
+    height: 1180px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+   margin-top: 10px;
+  
+}
+
+.technology{
+       width: 320px ;
+    height: 420px ;
+font-size: 20px;
+}
+
+.future{
+    width: 60% ;
+ 
+font-size: 25px;
+   
+}
+
+.discover{
+   width: 45%;
+   height: 48px;
+   background: #2673F0;
+   color: #ffff;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   border-radius: 05px;
+   font-size: 15px;
+   margin-bottom: 20px;
+ 
+}
+
+.pic6{
+    width: 80%;
+    height: 80%;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+.round{
+    background: url(Images/rounds.png);
+   width: 90%;
+    height: 703px;
+    margin-right: 200px;
+  
+}
+
+.producing-goods{
+    width: 98%;
+    height: 1890px;
+    background:#ffff,
+
+}
+
+.inside-producing-goods{
+   
+    width: 100%;
+    height: 1360px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    padding-left: 10px;
+}
+
+
+.about2{
+        width: 100% ;
+    height: 580px ;
+   
+    font-size: 22px;
+}
+
+  .pic7 {
+    width: 75%;
+    margin-left: 30px;
+  }
+
+
+
+.numbers{
+   
+    width: 100%;
+    height: 290px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-top: 200px;
+    
+}
+
+
+.easy-steps{
+   
+    width: 95%;
+    height: 200px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.how-we-work{
+
+    width: 100%;
+    height: 1402px;
+    margin: 70px 0px 0 0px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 70px;
+    align-items: center;
+}
+.bitmap18{
+    width: 370px;
+    height: 320px;
+    background: url(Images/Bitmap\(18\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.after-bitmap18{
+    width: 370px;
+    height: 80px;
+
+    margin-top: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 25px;
+}
+
+.soluta{
+    width: 200px;
+}
+
+.bitmap20{
+    width: 370px;
+    height: 320px;
+background: url(Images/Bitmap\(20\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+.bitmap19{
+    width: 370px;
+    height: 320px;
+    background: url(Images/Bitmap\(19\).png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+
+
+}

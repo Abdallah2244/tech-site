@@ -1,0 +1,113 @@
+.watch-our-video{
+      width: 100%;
+    height: 2524px;
+    background: #D4E3FC;
+}
+
+
+.Allow-humans{
+    width: 60%;
+    height: 230px;
+
+    margin-left: 20%;
+    margin-right: 20%;
+    display: flex;
+    text-align: center;
+    padding-top: 80px;
+    
+}
+
+.video-1{
+    width: 20%;
+    height: 606px;
+    margin-top: 10px;
+     margin-left: 10%;
+    margin-right: 20%;
+  
+}
+
+.video{
+    width: 80%;
+    height: 416px;
+    margin-top: 10px;
+     margin-left: 10%;
+    margin-right: 20%;
+}
+
+.after-video{
+    width: 650px;
+    height: 130px;
+    margin-left: 145px;
+    color: gray;
+    line-height: 30px;
+    
+}
+
+.pic8 {
+  width: 474px;
+  height: 344px;
+}
+
+.inside-videos{
+    
+    width: 100%;
+    height: 810px;
+    margin: 190px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+ul li{
+    margin-left: -27px;
+}
+
+.study-transformation{
+       width: 310px ;
+    height: 460px ;
+  
+    
+}
+
+.making-task{
+      width: 60%;
+    height: 100px;
+  
+    margin-left: 20%;
+    margin-right: 20%;
+    display: flex;
+    text-align: center;
+    padding-top: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.cards-in-third{
+     width: 82%;
+    height: 464px;
+    margin-left: 9%;
+    margin-right: 9%;
+    display: flex;
+    margin-top: 90px;
+    justify-content: space-between;
+   
+}
+
+.card1{
+    width: 340px;
+     height: 464px;
+     background: #ffff;
+     
+}
+
+.shield{
+    width: 304px;
+    padding: 30px;
+}
+
+.after-shield{
+    margin-top: 150px;
+    width: 240px;
+    line-height: 30px;
+}

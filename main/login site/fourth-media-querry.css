@@ -1,0 +1,465 @@
+@media (max-width:1440px) {
+.fourth-side{
+       width: 100%;
+    height: 2924px;
+    background: #ffff;
+}
+
+.inside-fourth-side{
+    width: 100%;
+    height: 810px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.service-in-fourth{
+       width: 466px ;
+    height: 460px ;
+
+    font-size: 25px;
+}
+
+.services{
+    width: 150px;
+    height: 48px ;
+    border: 1px solid #2673F0;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.explore-services{
+  
+  width: 1160px;
+  height: 110px;
+  margin: 70px 20px 0 05%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-services{
+    width: 90%;
+    height:368px ;
+    margin: 20px 05% 0 05%;
+    justify-content: space-between;
+    display: flex;
+}
+
+.card-i{
+    width: 270px;
+    height: 368px;
+    background: #EEEE;
+}
+
+.images-in-cardi{
+    margin: 30px 0 0 30px;
+}
+
+
+.after-images-in-cardi{
+    margin: 50px 30px 15px 30px;
+    width: 190px;
+    line-height: 30px;
+}
+
+.after-cardi{
+    width: 170px;
+    height: 48px;
+    border: 1px solid #2673F0;
+    margin-top: 80px;
+    margin-left: 43%;
+    margin-right: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2673F0;
+}
+
+.portfolio{
+    width: 440px;
+    height: 200px;
+    margin: 20% 45% 0 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 25px;
+}
+
+
+}
+
+@media (max-width:1200px) {
+
+    .fourth-side{
+       width: 100%;
+    height: 2924px;
+    background: #ffff;
+}
+
+.inside-fourth-side{
+    width: 100%;
+    height: 1270px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.service-in-fourth{
+       width: 466px ;
+    height: 460px ;
+    font-size: 25px;
+}
+
+.services{
+    width: 150px;
+    height: 48px ;
+    border: 1px solid #2673F0;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.explore-services{
+  
+  width: 400px;
+  height: 110px;
+  margin: 70px 20px 0 05%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-services{
+    width: 90%;
+    height:778px ;
+    margin: 20px 05% 0 05%;
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-i{
+    width: 45%;
+    height: 368px;
+    background: #EEEE;
+}
+
+.images-in-cardi{
+    margin: 30px 0 0 30px;
+}
+
+
+.after-images-in-cardi{
+    margin: 50px 30px 15px 30px;
+    width: 190px;
+    line-height: 30px;
+}
+
+.after-cardi{
+    width: 170px;
+    height: 48px;
+    border: 1px solid #2673F0;
+    margin-top: 80px;
+    margin-left: 43%;
+    margin-right: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2673F0;
+}
+
+.portfolio{
+    width: 440px;
+    height: 200px;
+    margin: 20% 45% 0 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 25px;
+}
+
+
+.images-after-portfolio{
+    width: 100%;
+    height: 920px;
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+margin-top: 80px;
+
+}
+
+
+.bitmap-21{
+    width: 470px;
+    height: 416px;
+    
+}
+
+.after-bitmap-21{
+    width: 410px;
+    margin-left: 15px;
+    
+}
+
+}
+
+
+@media (max-width:900px) {
+
+    .fourth-side{
+       width: 100%;
+    height: 2924px;
+    background: #ffff;
+}
+
+.inside-fourth-side{
+    width: 100%;
+    height: 1270px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.service-in-fourth{
+       width: 466px ;
+    height: 460px ;
+    font-size: 25px;
+}
+
+.services{
+    width: 150px;
+    height: 48px ;
+    border: 1px solid #2673F0;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.explore-services{
+  
+  width: 400px;
+  height: 110px;
+  margin: 70px 20px 0 05%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-services{
+    width: 90%;
+    height:778px ;
+    margin: 20px 05% 0 05%;
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-i{
+    width: 45%;
+    height: 368px;
+    background: #EEEE;
+}
+
+.images-in-cardi{
+    margin: 30px 0 0 30px;
+}
+
+
+.after-images-in-cardi{
+    margin: 50px 30px 15px 30px;
+    width: 190px;
+    line-height: 30px;
+}
+
+.after-cardi{
+    width: 170px;
+    height: 48px;
+    border: 1px solid #2673F0;
+    margin-top: 80px;
+    margin-left: 43%;
+    margin-right: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2673F0;
+}
+
+.portfolio{
+    width: 440px;
+    height: 200px;
+    margin: 20% 15% 0 15%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 25px;
+}
+
+
+.images-after-portfolio{
+    width: 100%;
+    height: 1820px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+margin-top: 80px;
+flex-direction: column;
+}
+
+
+.bitmap-21{
+    width: 70%;
+    height: 416px;
+    margin: 0 15% 0 15%;
+}
+
+.after-bitmap-21{
+    width: 410px;
+    margin-left: 15px;
+    
+}
+
+}
+
+
+
+@media (max-width:600px) {
+
+    .fourth-side{
+       width: 100%;
+    height: 2924px;
+    background: #ffff;
+}
+
+.inside-fourth-side{
+    width: 100%;
+    height: 1270px;
+    margin: 20px 0px 0 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.service-in-fourth{
+       width: 72% ;
+    height: 680px ;
+    font-size: 25px;
+    margin-bottom: 55%;
+}
+
+.services{
+    width: 150px;
+    height: 48px ;
+    border: 1px solid #2673F0;
+    color: #2673F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.explore-services{
+  
+  width: 45%;
+  height: 110px;
+  margin: 70px 20px 0 05%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-services{
+    width: 100%;
+    height:978px ;
+    margin: 20px 0% 0 0%;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.card-i{
+    width: 45%;
+    height: 458px;
+    background: #EEEE;
+}
+
+.images-in-cardi{
+    margin: 30px 0 0 30px;
+}
+
+
+.after-images-in-cardi{
+    margin: 50px 0px 15px 30px;
+    width: 70%;
+    height: 50%;
+    line-height: 30px;
+}
+
+.after-cardi{
+    width: 30%;
+    height: 48px;
+    border: 1px solid #2673F0;
+    margin-top: 80px;
+    margin-left: 35%;
+    margin-right: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2673F0;
+}
+
+.portfolio{
+    width:50%;
+    height: 300px;
+    margin: 20% 45% 0 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 25px;
+}
+
+
+.images-after-portfolio{
+    width: 100%;
+    height: 1820px;
+display: flex;
+justify-content: center;
+margin-top: 80px;
+flex-direction: column;
+}
+
+.bitmap22{
+    width:100% ;
+}
+
+.bitmap-21{
+    width: 80%;
+    height: 416px;
+    margin: 0 10% 0 10%;
+}
+
+.after-bitmap-21{
+    width: 50%;
+    margin-left: 15px;
+    
+}
+
+}
+
